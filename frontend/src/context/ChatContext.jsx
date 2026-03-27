@@ -15,7 +15,7 @@ export const ChatProvider = ({ children }) => {
 
     useEffect(() => {
         if (user) {
-            const newSocket = io('http://localhost:5000', {
+            const newSocket = io('https://secure-chat-api.onrender.com', {
                 auth: {
                     token: user.token
                 }

@@ -178,9 +178,9 @@ const ChatWindow = () => {
                             {m.fileUrl && (
                                 <div style={{ marginTop: '5px' }}>
                                     {m.fileType?.includes('image') ? (
-                                        <img src={`http://localhost:5000${m.fileUrl}`} alt="attachment" style={{ maxWidth: '100%', borderRadius: '8px', maxHeight: '200px' }} />
+                                        <img src={`https://secure-chat-api.onrender.com${m.fileUrl}`} alt="attachment" style={{ maxWidth: '100%', borderRadius: '8px', maxHeight: '200px' }} />
                                     ) : (
-                                        <a href={`http://localhost:5000${m.fileUrl}`} target="_blank" rel="noopener noreferrer" style={{ color: 'lightblue', textDecoration: 'underline' }}>
+                                        <a href={`https://secure-chat-api.onrender.com${m.fileUrl}`} target="_blank" rel="noopener noreferrer" style={{ color: 'lightblue', textDecoration: 'underline' }}>
                                             View Attachment
                                         </a>
                                     )}
